@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { @apply bg-black font-body text-neutral-100 antialiased; }
+h1, h2, h3 { @apply font-display; }
+
+@layer components {
+  .wrap { @apply mx-auto max-w-7xl px-6; }
+  .section { @apply py-24 md:py-36; }
+  .h2 { @apply text-3xl font-semibold leading-tight md:text-5xl; }
+  .silver { background: linear-gradient(110deg,#fff,#8e949c 45%,#e9edf2 60%,#777d85); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .glass { @apply border border-white/10 bg-white/[0.04] backdrop-blur-xl; }
+  .btn { @apply inline-block rounded-full px-7 py-3 text-sm font-semibold transition hover:-translate-y-0.5; }
+  .btn-solid { @apply btn bg-neutral-100 text-black hover:shadow-[0_0_40px_rgba(220,230,255,.45)]; }
+  .btn-line { @apply btn border border-white/30 hover:border-white; }
+  .field { @apply w-full border-b border-white/20 bg-transparent py-3 outline-none focus:border-white; }
+  .field option { @apply bg-neutral-900; }
+}
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

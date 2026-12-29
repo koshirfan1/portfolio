@@ -1,0 +1,19 @@
+# libraries aur build
+node_modules/
+.next/
+out/
+.wrangler/
+public/
+.mp4*
+# secrets
+.env
+.env.*
+.dev.vars
+
+# logs aur system files
+*.log
+.DS_Store
+Thumbs.db
+
+# agent ki diary
+.koshagent/

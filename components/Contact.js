@@ -43,7 +43,7 @@ export default function Contact() {
     <form onSubmit={send} className="glass grid gap-6 rounded-3xl p-8 md:grid-cols-2 md:p-12">
       {input('Name')}{input('Company', 'text', false)}{input('Email', 'email')}
       {select('Project Type', ['3D Product Animation', 'CGI Commercial', 'AI Video', 'Architectural Visualization', 'Motion Graphics'])}
-      {select('Budget', ['$100 – $500', '$500 – $1,000', '$1,000 – $5,000', '$5,000+'])}
+      {select('Budget', ['$50 – $100', '$100 – $300', '$300 – $1,000', '$1,000+'])}
       <label className="block text-sm text-neutral-400 md:col-span-2">Message
         <textarea name="Message" rows="4" required className="field text-base text-white" />
       </label>

@@ -16,7 +16,7 @@ export default function Hero() {
       <div className="absolute inset-0 grid gap-px md:grid-cols-3" aria-hidden="true">
         {clips.map((name, i) => (
           <motion.div key={name} className="relative overflow-hidden" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1.4, delay: i * 0.3 }}>
-            <motion.video src={`/media/${name}.mp4`} autoPlay={!reduce} muted loop playsInline className="absolute inset-0 h-full w-full object-cover"
+            <motion.video src={`/media/hero-${name}.mp4`} autoPlay={!reduce} muted loop playsInline className="absolute inset-0 h-full w-full object-cover"
               animate={{ scale: [1, 1.1] }} transition={{ duration: 18, repeat: Infinity, repeatType: 'mirror', ease: 'easeInOut' }} />
           </motion.div>
         ))}

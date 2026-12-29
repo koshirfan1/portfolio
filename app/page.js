@@ -1,6 +1,7 @@
 import Hero from '../components/Hero';
 import Work from '../components/Work';
 import Contact from '../components/Contact';
+import { BeforeAfter, Packages, Faq } from '../components/Extras';
 
 const services = [
   ['3D Product Animation', 'Your product in motion, from hero shots to exploded views.'],
@@ -42,6 +43,7 @@ export default function Page() {
           </div>
         </section>
         <Work />
+        <BeforeAfter />
         <section id="services" className="bg-neutral-950">
           <div className="section wrap">
             <h2 className="h2">Services</h2>
@@ -71,6 +73,8 @@ export default function Page() {
             <ul className="mt-10">{reasons.map((r) => <li key={r} className="silver border-t border-white/10 py-5 font-display text-2xl md:text-4xl">{r}</li>)}</ul>
           </div>
         </section>
+        <Packages />
+        <Faq />
         <section id="contact" className="section wrap max-w-4xl">
           <h2 className="h2 mb-10">Let’s Create Something Extraordinary</h2>
           <Contact />

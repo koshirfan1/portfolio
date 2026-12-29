@@ -15,11 +15,13 @@ const projects = [
 function Clip({ src }) {
   const ref = useRef(null);
   const visible = useInView(ref, { amount: 0.5 });
+  // Video tab download hoti hai jab card screen ke qareeb aaye.
+  const near = useInView(ref, { once: true, margin: '300px' });
   useEffect(() => {
     if (visible) ref.current.play().catch(() => {});
     else ref.current.pause();
-  }, [visible]);
-  return <video ref={ref} src={src} muted loop playsInline preload="metadata" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />;
+  }, [visible, near]);
+  return <video ref={ref} src={near ? src : undefined} muted loop playsInline preload="none" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />;
 }
 
 export default function Work() {

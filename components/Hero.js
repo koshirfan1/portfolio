@@ -10,7 +10,16 @@ export default function Hero() {
   const [clips, setClips] = useState([]);
   const reduce = useReducedMotion();
   // Phone par sirf ek video, taake data kam lage.
-  useEffect(() => setClips(window.matchMedia('(min-width: 768px)').matches ? reel : reel.slice(0, 1)), []);
+  // Pehle page khulta hai, videos us ke baad load hoti hain.
+  useEffect(() => {
+    let timer;
+    const load = () => {
+      timer = setTimeout(() => setClips(window.matchMedia('(min-width: 768px)').matches ? reel : reel.slice(0, 1)), 600);
+    };
+    if (document.readyState === 'complete') load();
+    else window.addEventListener('load', load, { once: true });
+    return () => { clearTimeout(timer); window.removeEventListener('load', load); };
+  }, []);
   return (
     <section className="relative flex min-h-svh items-end overflow-hidden">
       <div className="absolute inset-0 grid gap-px md:grid-cols-3" aria-hidden="true">

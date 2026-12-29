@@ -24,7 +24,12 @@ export default function Page() {
     <>
       <header className="glass fixed inset-x-0 top-0 z-20">
         <nav className="wrap flex h-16 items-center justify-between text-sm">
-          <a href="#" className="font-display text-lg font-bold">BridgeForge Studio</a>
+          <a href="#" className="flex items-center gap-2 font-display text-lg font-bold">
+              <svg viewBox="0 0 64 64" className="h-7 w-7" fill="none" stroke="#e9edf2" strokeWidth="5" strokeLinecap="round" aria-hidden="true">
+                <path d="M12 46C12 16 52 16 52 46M8 46H56M23 29V46M32 24V46M41 29V46" />
+              </svg>
+              BridgeForge Studio
+            </a>
           <div className="flex gap-6">
             {['Work', 'Services', 'Process'].map((n) => <a key={n} href={`#${n.toLowerCase()}`} className="hidden hover:text-white md:block">{n}</a>)}
             <a href="#contact">Contact</a>

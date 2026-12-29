@@ -80,7 +80,7 @@ export default function Page() {
           <Contact />
         </section>
       </main>
-      <footer className="wrap border-t border-white/10 py-8 pb-24 text-sm text-neutral-500">
+      <footer className="wrap border-t border-white/10 py-8 pb-24 text-center text-sm text-neutral-500">
         <p>© 2026 BridgeForge Studio, bridgeforge.shop</p>
         <p className="mt-2"><a href="mailto:khandev1211@gmail.com" className="hover:text-white">khandev1211@gmail.com</a></p>
         <p className="mt-2"><a href="https://wa.me/923433791141" className="hover:text-white">WhatsApp: +92 343 3791141</a></p>

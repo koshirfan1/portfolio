@@ -22,20 +22,6 @@ const reasons = ['Hollywood-quality visuals', 'Modern AI workflow', 'Fast produc
 export default function Page() {
   return (
     <>
-      <header className="glass fixed inset-x-0 top-0 z-20">
-        <nav className="wrap flex h-16 items-center justify-between text-sm">
-          <a href="#" className="flex items-center gap-2 font-display text-lg font-bold">
-              <svg viewBox="0 0 64 64" className="h-7 w-7" fill="none" stroke="#e9edf2" strokeWidth="5" strokeLinecap="round" aria-hidden="true">
-                <path d="M12 46C12 16 52 16 52 46M8 46H56M23 29V46M32 24V46M41 29V46" />
-              </svg>
-              BridgeForge Studio
-            </a>
-          <div className="flex gap-6">
-            {['Work', 'Services', 'Process'].map((n) => <a key={n} href={`#${n.toLowerCase()}`} className="hidden hover:text-white md:block">{n}</a>)}
-            <a href="#contact">Contact</a>
-          </div>
-        </nav>
-      </header>
       <main>
         <Hero />
         <section className="section wrap grid gap-10 md:grid-cols-2">
@@ -85,12 +71,6 @@ export default function Page() {
           <Contact />
         </section>
       </main>
-      <footer className="wrap border-t border-white/10 py-8 pb-24 text-center text-sm text-neutral-500">
-        <p>© 2026 BridgeForge Studio, bridgeforge.shop</p>
-        <p className="mt-2"><a href="mailto:khandev1211@gmail.com" className="hover:text-white">khandev1211@gmail.com</a></p>
-        <p className="mt-2"><a href="https://wa.me/923433791141" className="hover:text-white">WhatsApp: +92 343 3791141</a></p>
-      </footer>
-      <a href="https://wa.me/923433791141?text=Hi%20BridgeForge%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" className="btn-solid fixed bottom-5 right-5 z-20 shadow-lg">WhatsApp</a>
     </>
   );
 }

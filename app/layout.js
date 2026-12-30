@@ -1,4 +1,6 @@
 import './globals.css';
+import Nav from '../components/Nav';
+import Footer from '../components/Footer';
 import { Syne, Manrope } from 'next/font/google';
 
 const display = Syne({ subsets: ['latin'], variable: '--display' });
@@ -18,7 +20,9 @@ export default function Layout({ children }) {
   return (
     <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body>
+        <Nav />
         {children}
+        <Footer />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       </body>
     </html>

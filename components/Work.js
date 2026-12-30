@@ -20,14 +20,14 @@ export default function Work() {
   return (
     <section id="work" className="section wrap" style={{ perspective: 1200 }}>
       <h2 className="h2">Selected work</h2>
-      <div className="mt-12 grid gap-6 md:grid-cols-6">
+      <div className="mt-12 grid gap-6 md:grid-cols-4">
         {projects.map((p) => (
           <motion.article key={p.title} whileHover={{ rotateX: 3, rotateY: -3, y: -6 }}
-            className={`glass group flex flex-col overflow-hidden rounded-2xl ${p.soon ? 'md:col-span-3' : 'md:col-span-2'}`}>
+            className={`glass group flex flex-col overflow-hidden rounded-2xl ${p.soon || p.wide ? 'md:col-span-4' : ''}`}>
             {p.soon ? (
               <div className="grid h-48 place-items-center font-display text-2xl" style={{ background: `radial-gradient(circle at 50% 30%, ${p.tone}88, #08090b 75%)` }}>Coming soon</div>
             ) : (
-              <Link href={`/work/${p.slug}`} aria-label={p.title} className="block aspect-[4/5] overflow-hidden bg-black"><Clip src={p.video} /></Link>
+              <Link href={`/work/${p.slug}`} aria-label={p.title} className={`block overflow-hidden bg-black ${p.wide ? 'aspect-video' : 'aspect-[4/5]'}`}><Clip src={p.video} /></Link>
             )}
             <div className="flex flex-1 flex-col items-start p-6">
               <p className="text-sm text-neutral-400">{p.cat}</p>

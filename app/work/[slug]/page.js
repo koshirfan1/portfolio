@@ -18,7 +18,7 @@ export default async function Project({ params }) {
   const p = find((await params).slug);
   const wa = `https://wa.me/923433791141?text=${encodeURIComponent(`Hi BridgeForge, I saw the ${p.title} and want something similar.`)}`;
   return (
-    <main className="wrap py-10">
+    <main className="wrap pb-20 pt-24">
       <Link href="/#work" className="btn-line">Back to all work</Link>
       <div className="mt-10 grid items-start gap-10 md:grid-cols-2">
         <video src={p.video} controls playsInline preload="metadata" className="mx-auto max-h-[80svh] w-full rounded-2xl bg-neutral-950" />

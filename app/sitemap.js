@@ -1,4 +1,10 @@
+import { projects } from '../lib/projects';
+
 export const dynamic = 'force-static';
 export default function sitemap() {
-  return [{ url: 'https://bridgeforge.shop/', priority: 1 }];
+  const base = 'https://bridgeforge.shop';
+  return [
+    { url: `${base}/`, priority: 1 },
+    ...projects.filter((p) => !p.soon).map((p) => ({ url: `${base}/work/${p.slug}`, priority: 0.8 })),
+  ];
 }

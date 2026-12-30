@@ -20,10 +20,10 @@ export default function Work() {
   return (
     <section id="work" className="section wrap" style={{ perspective: 1200 }}>
       <h2 className="h2">Selected work</h2>
-      <div className="mt-12 grid gap-6 md:grid-cols-4">
+      <div className="mt-12 grid gap-6 md:grid-cols-3 lg:grid-cols-5">
         {projects.map((p) => (
           <motion.article key={p.title} whileHover={{ rotateX: 3, rotateY: -3, y: -6 }}
-            className={`glass group flex flex-col overflow-hidden rounded-2xl ${p.soon || p.wide ? 'md:col-span-4' : ''}`}>
+            className={`glass group flex flex-col overflow-hidden rounded-2xl ${p.soon || p.wide ? 'md:col-span-full' : ''}`}>
             {p.soon ? (
               <div className="grid h-48 place-items-center font-display text-2xl" style={{ background: `radial-gradient(circle at 50% 30%, ${p.tone}88, #08090b 75%)` }}>Coming soon</div>
             ) : (

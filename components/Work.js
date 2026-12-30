@@ -13,7 +13,7 @@ function Clip({ src }) {
     if (visible) ref.current.play().catch(() => {});
     else ref.current.pause();
   }, [visible, near]);
-  return <video ref={ref} src={near ? src : undefined} muted loop playsInline preload="none" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />;
+  return <video ref={ref} src={near ? src : undefined} poster={src.replace('/media/', '/media/poster-').replace('.mp4', '.jpg')} muted loop playsInline preload="none" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />;
 }
 
 export default function Work() {

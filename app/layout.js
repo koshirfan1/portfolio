@@ -6,8 +6,8 @@ import { Syne, Manrope } from 'next/font/google';
 const display = Syne({ subsets: ['latin'], variable: '--display' });
 const body = Manrope({ subsets: ['latin'], variable: '--body' });
 const url = 'https://bridgeforge.shop';
-const title = 'BridgeForge Studio | CGI Commercials and 3D Product Animation';
-const description = 'Premium 3D CGI commercials, product animation and AI visual production for luxury, automotive, tech, real estate and ecommerce brands.';
+const title = '3D Product Animation & CGI Ads Studio | BridgeForge Studio';
+const description = 'CGI commercials and 3D product animation for perfume, watch, car, tech and real estate brands. Based in Pakistan, working worldwide. From $50.';
 
 export const metadata = {
   metadataBase: new URL(url), title, description,
@@ -16,7 +16,9 @@ export const metadata = {
 };
 
 export default function Layout({ children }) {
-  const ld = { '@context': 'https://schema.org', '@type': 'ProfessionalService', name: 'BridgeForge Studio', url, description };
+  const ld = { '@context': 'https://schema.org', '@type': 'ProfessionalService', name: 'BridgeForge Studio', url, description,
+    logo: `${url}/icon.svg`, image: `${url}/opengraph-image.jpg`, telephone: '+923433791141', email: 'khandev1211@gmail.com', priceRange: 'From $50',
+    areaServed: ['Pakistan', 'Worldwide'], knowsAbout: ['3D product animation', 'CGI commercials', 'Architectural visualization', 'Motion graphics'] };
   return (
     <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body>
